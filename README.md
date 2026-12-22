@@ -62,3 +62,4 @@ Set the sub-bass control to zero on day one and leave it there until you know yo
 Waves CLA Bass is a product of Waves Audio Ltd. Product names and trademarks belong to their respective owners. This page is an independent, unaffiliated write-up and is not endorsed by or affiliated with Waves Audio Ltd.
 
 <!-- m:e6ed6d82c7 -->
+
